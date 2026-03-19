@@ -1,0 +1,23 @@
+/* Estilos generales del body */
+body {
+    font-family: Arial, sans-serif;  /* Fuente principal de la app */
+    background-color: #f5f5f5;       /* Color de fondo gris claro */
+}
+
+/* Estilo para los títulos h2 */
+h2 {
+    text-align: center;  /* Centrar el texto */
+}
+
+/* Estilo para los inputs */
+input {
+    margin: 5px;     /* Espacio exterior alrededor del input */
+    padding: 8px;    /* Espacio interior */
+}
+
+/* Estilo para los botones */
+button {
+    padding: 8px 12px;  /* Espacio interno (alto y ancho del botón) */
+    margin: 10px;       /* Espacio exterior */
+    cursor: pointer;    /* Cambia el cursor a mano al pasar por encima */
+}
